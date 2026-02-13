@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+groq
+python-dotenv
+pydantic
+chromadb
+sentence-transformers
+sqlalchemy
+aiohttp
+redis
+tiktoken
+langchain-groq
+
